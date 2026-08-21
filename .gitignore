@@ -1,0 +1,10 @@
+# Sanal ortam
+venv/
+__pycache__/
+
+# Veri ve cikti dosyalari
+data/
+output/
+
+# macOS sistem dosyalari
+.DS_Store
